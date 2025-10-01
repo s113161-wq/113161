@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Chess</h1>
+    <div id="game-container">
+        <div class="captured-pieces" id="white-captured"></div>
+        <div id="board-container">
+            <div id="board"></div>
+            <div id="promotion-box" class="hidden">
+                <div class="promotion-piece" data-piece="q">♕</div>
+                <div class="promotion-piece" data-piece="r">♖</div>
+                <div class="promotion-piece" data-piece="b">♗</div>
+                <div class="promotion-piece" data-piece="n">♘</div>
+            </div>
+        </div>
+        <div class="captured-pieces" id="black-captured"></div>
+    </div>
+    <div id="game-info">
+        <h2 id="status">White's Turn</h2>
+        <button id="reset-button">Reset Game</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
